@@ -26,10 +26,10 @@ Each project includes documentation, configuration steps, PowerShell commands, t
 
 | Project | Description | Status |
 |---|---|---|
-| 01 - Windows Server Installation | Install and configure Windows Server 2022 | Planned |
-| 02 - Active Directory | Install and configure Active Directory Domain Services | Planned |
-| 03 - DNS and DHCP | Configure network services | Planned |
-| 04 - Windows Client Management | Join Windows 11 clients to the domain | Planned |
+| 01 - Windows Server Installation | Install and configure Windows Server 2022 | Completed |
+| 02 - Active Directory | Install and configure Active Directory Domain Services | In Progress |
+| 03 - DNS and DHCP | Configure network services | In Progress |
+| 04 - Windows Client Management | Join Windows 11 clients to the domain | In Process |
 | 05 - Group Policy | Configure centralized client policies | Planned |
 | 06 - File Server | Configure shared folders and permissions | Planned |
 | 07 - PowerShell | Automate common administrative tasks | Planned |
