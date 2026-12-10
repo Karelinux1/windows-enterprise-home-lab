@@ -1,4 +1,3 @@
-
 # Windows Enterprise Home Lab
 
 ## Overview
@@ -11,31 +10,34 @@ Each project includes documentation, configuration steps, PowerShell commands, t
 
 ## Lab Environment
 
-| Component | Configuration |
-|---|---|
-| Server Operating System | Windows Server 2022 Standard |
-| Client Operating System | Windows 11 Pro |
-| Server Hardware | MacBook Air (Early 2014) |
-| Server RAM | 8 GB |
-| Virtualization | To be documented |
-| Directory Services | Active Directory Domain Services |
-| Network Services | DNS and DHCP |
-| Administration | Server Manager and PowerShell |
+| **Component**           | **Configuration**                         |
+| ----------------------- | ------------------------------------------ |
+| Server Operating System | Windows Server 2022 Standard Evaluation   |
+| Physical Client OS      | Windows 10                                 |
+| Virtual Client OS       | Windows 11 Pro                             |
+| Server Hardware         | MacBook Air 6,2 (Early 2014)               |
+| Server RAM              | 8 GB                                       |
+| Server Installation     | Boot Camp                                  |
+| Virtualization          | To be documented                           |
+| Domain Name             | klg.local (planned)                        |
+| Directory Services      | Active Directory Domain Services (planned) |
+| Network Services        | DNS and DHCP (planned)                     |
+| Administration          | Server Manager and PowerShell              |
 
 ## Projects
 
-| Project | Description | Status |
-|---|---|---|
-| 01 - Windows Server Installation | Install and configure Windows Server 2022 | Completed |
-| 02 - Active Directory | Install and configure Active Directory Domain Services | In Progress |
-| 03 - DNS and DHCP | Configure network services | In Progress |
-| 04 - Windows Client Management | Join Windows 11 clients to the domain | In Process |
-| 05 - Group Policy | Configure centralized client policies | Planned |
-| 06 - File Server | Configure shared folders and permissions | Planned |
-| 07 - PowerShell | Automate common administrative tasks | Planned |
-| 08 - Help Desk Scenarios | Document realistic IT support tickets | Planned |
-| 09 - Security and Backup | Practice account security and recovery | Planned |
-| 10 - Remote Administration | Manage computers remotely | Planned |
+| **Project**                      | **Description**                                        | **Status**  |
+| -------------------------------- | ------------------------------------------------------ | ----------- |
+| 01 - Windows Server Installation | Install and configure Windows Server 2022              | In Progress |
+| 02 - Active Directory            | Install and configure Active Directory Domain Services | Planned     |
+| 03 - DNS and DHCP                | Configure network services                             | Planned     |
+| 04 - Windows Client Management   | Join Windows clients to the domain                     | Planned     |
+| 05 - Group Policy                | Configure centralized client policies                  | Planned     |
+| 06 - File Server                 | Configure shared folders and permissions               | Planned     |
+| 07 - PowerShell                  | Automate common administrative tasks                   | Planned     |
+| 08 - Help Desk Scenarios         | Document realistic IT support tickets                  | Planned     |
+| 09 - Security and Backup         | Practice account security and recovery                 | Planned     |
+| 10 - Remote Administration       | Manage computers remotely                              | Planned     |
 
 ## Technical Skills
 
@@ -44,7 +46,7 @@ The lab will demonstrate practical experience with:
 - Windows Server 2022 administration
 - Active Directory user and group management
 - DNS and DHCP configuration
-- Windows 11 domain integration
+- Windows client domain integration
 - Group Policy Objects (GPO)
 - File sharing and NTFS permissions
 - PowerShell scripting
@@ -56,9 +58,9 @@ The lab will demonstrate practical experience with:
 
 The planned environment will include:
 
-- SERVER01 — Windows Server 2022 and Active Directory
-- CLIENT01 — Windows 11 Pro domain-joined workstation
-- CLIENT02 — Additional Windows client for testing (future expansion)
+- SERVERKLG — Windows Server 2022 and Active Directory
+- CLIENT01 — Physical Windows 10 domain-joined workstation
+- CLIENT02 — Virtual Windows 11 Pro domain-joined workstation
 
 A network diagram will be added as the lab develops.
 
