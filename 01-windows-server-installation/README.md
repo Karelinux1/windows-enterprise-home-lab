@@ -53,7 +53,7 @@ The server will use the following naming convention:
 
 | Setting | Planned Value |
 |---|---|
-| Computer Name | SERVER01 |
+| Computer Name | SERVERKLG |
 | Server Role | Future Domain Controller |
 | IPv4 Address | To be determined |
 | Subnet Mask | 255.255.255.0 |
@@ -83,12 +83,12 @@ The installation process will follow these steps:
 
 ### 6.1 Rename the Server
 
-The server will be renamed to `SERVER01`.
+The server will be renamed to `SERVERKLG`.
 
 PowerShell command:
 
 ```powershell
-Rename-Computer -NewName "SERVER01" -Restart
+Rename-Computer -NewName "SERVERKLG" -Restart
 ```
 
 The computer will restart after executing this command.
@@ -102,7 +102,7 @@ hostname
 Expected result:
 
 ```text
-SERVER01
+SERVERKLG
 ```
 
 ### 6.3 Verify the Operating System
