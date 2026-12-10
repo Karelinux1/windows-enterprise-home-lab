@@ -230,6 +230,11 @@ Screenshots will be stored in the `screenshots` subfolder.
 
 Screenshots will be added after the corresponding tasks have been completed.
 
+### 11.2 Server Manager Dashboard
+
+The Server Manager dashboard was verified after completing the Windows Server installation.
+
+![Server Manager Dashboard](screenshots/02-server-manager-dashboard.png)
 ## 12. Troubleshooting Log
 
 Real problems encountered during the installation and configuration will be documented here.
